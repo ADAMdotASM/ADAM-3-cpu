@@ -1,0 +1,1181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<circuit>
+  <version>2</version>
+  <attributes/>
+  <visualElements>
+    <visualElement>
+      <elementName>Clock</elementName>
+      <elementAttributes>
+        <entry>
+          <string>runRealTime</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>Frequency</string>
+          <int>100000</int>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>NetName</string>
+          <string>Clk</string>
+        </entry>
+      </elementAttributes>
+      <pos x="460" y="360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Clk</string>
+        </entry>
+      </elementAttributes>
+      <pos x="720" y="380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>16</int>
+        </entry>
+      </elementAttributes>
+      <pos x="600" y="340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>En</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="380"/>
+    </visualElement>
+    <visualElement>
+      <elementName>And</elementName>
+      <elementAttributes>
+        <entry>
+          <string>wideShape</string>
+          <boolean>true</boolean>
+        </entry>
+      </elementAttributes>
+      <pos x="360" y="340"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Counter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>13</int>
+        </entry>
+      </elementAttributes>
+      <pos x="360" y="200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Clk</string>
+        </entry>
+      </elementAttributes>
+      <pos x="360" y="220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="340" y="200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="700" y="360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>mirror</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>splitterSpreading</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>13</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>4,7,1,1</string>
+        </entry>
+      </elementAttributes>
+      <pos x="440" y="200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>mirror</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>splitterSpreading</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>4,7,1,1</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>13</string>
+        </entry>
+      </elementAttributes>
+      <pos x="640" y="200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Step</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>4</int>
+        </entry>
+        <entry>
+          <string>InDefault</string>
+          <value v="1" z="false"/>
+        </entry>
+      </elementAttributes>
+      <pos x="620" y="200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Op</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>7</int>
+        </entry>
+      </elementAttributes>
+      <pos x="620" y="160"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>CF</string>
+        </entry>
+      </elementAttributes>
+      <pos x="620" y="120"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~Bi</string>
+        </entry>
+      </elementAttributes>
+      <pos x="820" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~Ai</string>
+        </entry>
+      </elementAttributes>
+      <pos x="860" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~CHi</string>
+        </entry>
+      </elementAttributes>
+      <pos x="700" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~CLi</string>
+        </entry>
+      </elementAttributes>
+      <pos x="740" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>CE</string>
+        </entry>
+      </elementAttributes>
+      <pos x="500" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~MHi</string>
+        </entry>
+      </elementAttributes>
+      <pos x="620" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~MLi</string>
+        </entry>
+      </elementAttributes>
+      <pos x="660" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>ME</string>
+        </entry>
+      </elementAttributes>
+      <pos x="540" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>MA</string>
+        </entry>
+      </elementAttributes>
+      <pos x="580" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>~Ri</string>
+        </entry>
+      </elementAttributes>
+      <pos x="780" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>mirror</string>
+          <boolean>true</boolean>
+        </entry>
+        <entry>
+          <string>splitterSpreading</string>
+          <int>2</int>
+        </entry>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>16</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>1*16</string>
+        </entry>
+      </elementAttributes>
+      <pos x="860" y="560"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>inv</string>
+        </entry>
+      </elementAttributes>
+      <pos x="460" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>ci</string>
+        </entry>
+      </elementAttributes>
+      <pos x="420" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>EI</string>
+        </entry>
+      </elementAttributes>
+      <pos x="260" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>OS0</string>
+        </entry>
+      </elementAttributes>
+      <pos x="380" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>OS1</string>
+        </entry>
+      </elementAttributes>
+      <pos x="340" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>OS2</string>
+        </entry>
+      </elementAttributes>
+      <pos x="300" y="540"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>1: Ao
+2: Bo
+3: So
+4: CLo
+5: CHo
+6: 
+7: Ro</string>
+        </entry>
+      </elementAttributes>
+      <pos x="100" y="440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Ground</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>16</int>
+        </entry>
+      </elementAttributes>
+      <pos x="860" y="580"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Text</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Description</string>
+          <string>Default: 0x007f
+Fetch: 0x727f
+EI: 0x807f
+
+JMP: 
+405f
+503f
+71f7
+70ef
+
+Skip JMP:
+027f    x2
+
+get addr:
+725f
+723f</string>
+        </entry>
+      </elementAttributes>
+      <pos x="80" y="-80"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Splitter</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Input Splitting</string>
+          <string>16</string>
+        </entry>
+        <entry>
+          <string>Output Splitting</string>
+          <string>8,8</string>
+        </entry>
+      </elementAttributes>
+      <pos x="860" y="360"/>
+    </visualElement>
+    <visualElement>
+      <elementName>EEPROMDualPort</elementName>
+      <elementAttributes>
+        <entry>
+          <string>AddrBits</string>
+          <int>13</int>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>HIGH</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
+        </entry>
+        <entry>
+          <string>Data</string>
+          <data>72,80,14*0,72,72,80,13*0,72,4,3c,80,12*0,72,4,30,80,12*0,72,72
+,30,80,12*0,72,80,50,71,70,80,10*0,72,2,2,80,12*0,72,40,50,71
+,70,80,10*0,72,31,10,4,30,70,40,50,71,70,80,5*0,72,31,10,4,30
+,70,2,2,80,7*0,72,72,72,70,30,80,10*0,72,72,72,70,30,80,10*0,72,72,72
+,70,3c,80,10*0,72,72,72,70,34,80,10*0,72,72,72,70,80,11*0,72,72,72
+,10,80,11*0,72,0,4,70,10,20,4,30,10,70,80,5*0,72,0,4,70,3c,10,10
+,70,80,7*0,72,4,38,80,12*0,72,30,30,80,12*0,72,72,60,80,12*0,72
+,31,10,4,70,40,30,50,20,30,40,50,71,70,31,70,72,31,10,4,70,3c
+,70,3c,70,20,10,33,72,80,0,0,72,10,30,80,12*0,72,10,34,8*30,80
+,4*0,72,80,14*0,72,10,30,80,12*0,72,10,8*30,80,5*0,4*72,20,80
+,10*0,72,10,30,40,50,71,70,80,8*0,72,10,30,2,2,80,10*0,72,72,72
+,70,3c,80,10*0,72,72,3c,80,12*0,72,72,72,71,70,20,70,80,8*0,72,72,72
+,71,70,20,10,80,8*0,72,4,70,40,30,50,20,30,40,50,71,70,80,0,0,0
+,72,4,70,3c,70,3c,70,20,10,80,6*0,72,80,14*0,72,80,14*0,72,10
+,31,3c,80,11*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,72,72
+,70,72,72,20,80,8*0,72,80,14*0,72,80,14*0,72,31,10,72,72,70,34
+,3c,31,70,80,5*0,72,31,10,72,72,70,34,30,1,70,0,30,31,70,80,0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,72,72,70,10,20
+,4,3c,70,20,80,5*0,72,72,72,70,10,4,30,70,20,80,6*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,31,80,13*0,72
+,31,72,72,20,80,10*0,72,80,14*0,72,10,80,13*0,72,72,72,70,80,11*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,72,72,80,10,20
+,4,3c,70,20,80,5*0,72,72,72,70,10,4,30,70,20,80,6*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,70,31,34,10,72,34
+,70,30,30,80,5*0,72,72,72,70,30,30,80,9*0,72,72,30,30,80,11*0
+,72,72,72,10,30,70,34,80,8*0,72,10,30,72,34,80,10*0,72,10,30,72
+,34,80,10*0,72,80,14*0,72,80,14*0,72,72,80,13*0,72,4,3c,80,12*0
+,72,4,30,80,12*0,72,72,30,80,12*0,72,40,50,71,70,80,10*0,72,40
+,50,71,70,80,10*0,72,2,2,80,12*0,72,31,10,4,30,70,2,2,80,7*0,72
+,31,10,4,30,70,40,50,71,70,80,5*0,72,72,72,70,30,80,10*0,72,72,72
+,70,38,80,10*0,72,72,72,70,3c,80,10*0,72,72,72,70,3c,80,10*0,72,72,72
+,70,80,11*0,72,72,72,10,80,11*0,72,0,4,70,10,20,4,30,10,70,80
+,5*0,72,0,4,70,3c,10,10,70,80,7*0,72,4,38,80,12*0,72,30,30,80
+,12*0,72,72,60,80,12*0,72,31,10,4,70,40,30,50,20,30,40,50,71,70
+,31,70,72,31,10,4,70,3c,70,3c,70,20,10,33,72,80,0,0,72,10,30,80
+,12*0,72,10,34,8*38,80,4*0,72,80,14*0,72,10,38,80,12*0,72,10,8*38
+,80,5*0,4*72,20,80,10*0,72,10,30,2,2,80,10*0,72,10,30,40,50,71
+,70,80,8*0,72,72,72,70,3c,80,10*0,72,72,3c,80,12*0,72,72,72,71
+,70,20,70,80,8*0,72,72,72,71,70,20,10,80,8*0,72,4,70,40,30,50
+,20,30,40,50,71,70,80,0,0,0,72,4,70,3c,70,3c,70,20,10,80,6*0,72
+,80,14*0,72,80,14*0,72,10,31,3c,80,11*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,72,72,70,72,72,20,80,8*0,72,80,14*0
+,72,80,14*0,72,31,10,72,72,70,34,3c,1,70,0,3c,31,70,80,0,72,31
+,10,72,72,70,34,30,31,70,80,5*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,72,72,70,10,20,4,3c,70,20,80,5*0,72,72,72,70,10
+,4,30,70,20,80,6*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,31,80,13*0,72,31,72,72,20,80,10*0,72,80,14*0,72
+,10,80,13*0,72,72,72,70,80,11*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,72,72,70,10,20,4,3c,70,20,80,5*0,72,72,72,80,10
+,4,30,70,20,80,6*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,70,31,34,10,72,34,70,30,30,80,5*0,72,72,72,70,30,30
+,80,9*0,72,72,30,30,80,11*0,72,72,72,10,30,70,34,80,8*0,72,10
+,30,72,34,80,10*0,72,10,30,72,34,80,10*0,72,80,14*0,72,80,14*0
+,72,72,80,13*0,72,4,3c,80,12*0,72,4,30,80,12*0,72,72,30,80,12*0
+,72,80,50,71,70,80,10*0,72,2,2,80,12*0,72,40,50,71,70,80,10*0
+,72,31,10,4,30,70,40,50,71,70,80,5*0,72,31,10,4,30,70,2,2,80,7*0
+,72,72,72,70,30,80,10*0,72,72,72,70,30,80,10*0,72,72,72,70,3c
+,80,10*0,72,72,72,70,34,80,10*0,72,72,72,70,80,11*0,72,72,72,10
+,80,11*0,72,0,4,70,10,20,4,30,10,70,80,5*0,72,0,4,70,3c,10,10
+,70,80,7*0,72,4,38,80,12*0,72,30,30,80,12*0,72,72,60,80,12*0,72
+,31,10,4,70,40,30,50,20,30,40,50,71,70,31,70,72,31,10,4,70,3c
+,70,3c,70,20,10,33,72,80,0,0,72,10,30,80,12*0,72,10,34,8*30,80
+,4*0,72,80,14*0,72,10,30,80,12*0,72,10,8*30,80,5*0,4*72,20,80
+,10*0,72,10,30,40,50,71,70,80,8*0,72,10,30,2,2,80,10*0,72,72,72
+,70,3c,80,10*0,72,72,3c,80,12*0,72,72,72,71,70,20,70,80,8*0,72,72,72
+,71,70,20,10,80,8*0,72,4,70,40,30,50,20,30,40,50,71,70,80,0,0,0
+,72,4,70,3c,70,3c,70,20,10,80,6*0,72,80,14*0,72,80,14*0,72,10
+,31,3c,80,11*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,72,72
+,70,72,72,20,80,8*0,72,80,14*0,72,80,14*0,72,31,10,72,72,70,34
+,3c,31,70,80,5*0,72,31,10,72,72,70,34,30,1,70,0,30,31,70,80,0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,72,72,70,10,20
+,4,3c,70,20,80,5*0,72,72,72,70,10,4,30,70,20,80,6*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,31,80,13*0,72
+,31,72,72,20,80,10*0,72,80,14*0,72,10,80,13*0,72,72,72,70,80,11*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,72,72,80,10,20
+,4,3c,70,20,80,5*0,72,72,72,70,10,4,30,70,20,80,6*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,70,31,34,10,72,34
+,70,30,30,80,5*0,72,72,72,70,30,30,80,9*0,72,72,30,30,80,11*0
+,72,72,72,10,30,70,34,80,8*0,72,10,30,72,34,80,10*0,72,10,30,72
+,34,80,10*0,72,80,14*0,72,80,14*0,72,72,80,13*0,72,4,3c,80,12*0
+,72,4,30,80,12*0,72,72,30,80,12*0,72,40,50,71,70,80,10*0,72,40
+,50,71,70,80,10*0,72,2,2,80,12*0,72,31,10,4,30,70,2,2,80,7*0,72
+,31,10,4,30,70,40,50,71,70,80,5*0,72,72,72,70,30,80,10*0,72,72,72
+,70,38,80,10*0,72,72,72,70,3c,80,10*0,72,72,72,70,3c,80,10*0,72,72,72
+,70,80,11*0,72,72,72,10,80,11*0,72,0,4,70,10,20,4,30,10,70,80
+,5*0,72,0,4,70,3c,10,10,70,80,7*0,72,4,38,80,12*0,72,30,30,80
+,12*0,72,72,60,80,12*0,72,31,10,4,70,40,30,50,20,30,40,50,71,70
+,31,70,72,31,10,4,70,3c,70,3c,70,20,10,33,72,80,0,0,72,10,30,80
+,12*0,72,10,34,8*38,80,4*0,72,80,14*0,72,10,38,80,12*0,72,10,8*38
+,80,5*0,4*72,20,80,10*0,72,10,30,2,2,80,10*0,72,10,30,40,50,71
+,70,80,8*0,72,72,72,70,3c,80,10*0,72,72,3c,80,12*0,72,72,72,71
+,70,20,70,80,8*0,72,72,72,71,70,20,10,80,8*0,72,4,70,40,30,50
+,20,30,40,50,71,70,80,0,0,0,72,4,70,3c,70,3c,70,20,10,80,6*0,72
+,80,14*0,72,80,14*0,72,10,31,3c,80,11*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,72,72,70,72,72,20,80,8*0,72,80,14*0
+,72,80,14*0,72,31,10,72,72,70,34,3c,1,70,0,3c,31,70,80,0,72,31
+,10,72,72,70,34,30,31,70,80,5*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,72,72,70,10,20,4,3c,70,20,80,5*0,72,72,72,70,10
+,4,30,70,20,80,6*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,31,80,13*0,72,31,72,72,20,80,10*0,72,80,14*0,72
+,10,80,13*0,72,72,72,70,80,11*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,72,72,70,10,20,4,3c,70,20,80,5*0,72,72,72,80,10
+,4,30,70,20,80,6*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0
+,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80
+,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72,80,14*0,72
+,80,14*0,72,70,31,34,10,72,34,70,30,30,80,5*0,72,72,72,70,30,30
+,80,9*0,72,72,30,30,80,11*0,72,72,72,10,30,70,34,80,8*0,72,10
+,30,72,34,80,10*0,72,10,30,72,34,80,10*0,72,80,13*0,80</data>
+        </entry>
+      </elementAttributes>
+      <pos x="1000" y="400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>EEPROMDualPort</elementName>
+      <elementAttributes>
+        <entry>
+          <string>AddrBits</string>
+          <int>13</int>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>LOW</string>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>8</int>
+        </entry>
+        <entry>
+          <string>Data</string>
+          <data>10*7f,0,6*7f,7c,15*7f,7d,7c,14*7f,7d,7c,14*7f,7d,7c,15*7f,3f,f7
+,ef,28*7f,5f,3f,f7,ef,12*7f,1f,fb,7e,7f,fe,5f,3f,f7,ef,7*7f,1f
+,fb,7e,7f,fe,11*7f,5f,3f,fd,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fd
+,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fc,13*7f,5f,3f,fb,13*7f,3f,5f
+,dd,fb,7e,5d,fb,5f,fe,7*7f,3f,5d,fe,fe,fb,5f,fc,9*7f,7d,15*7f
+,fd,15*7f,5f,fc,14*7f,1f,fb,1d,de,fb,5e,fb,5f,fb,5f,3f,f7,ef,1f
+,fe,7f,1f,fb,1d,de,5e,ef,5e,f7,5f,fb,1f,fe,4*7f,7d,7c,14*7f,7d
+,7f,8*7c,22*7f,7d,7c,14*7f,7d,8*7c,7*7f,7d,5f,3f,fb,12*7f,7d,7f
+,5f,3f,f7,ef,10*7f,7d,15*7f,5f,3f,fd,7d,12*7f,7d,7d,14*7f,5f,3f
+,fd,bf,5f,fc,10*7f,5f,3f,fd,bf,5f,fb,10*7f,1d,de,fb,5e,fb,5f,fb
+,5f,3f,f7,ef,5*7f,1d,de,5e,ef,5e,f7,5f,fb,40*7f,7d,7e,7c,77*7f
+,5f,3f,fd,5f,3f,fb,42*7f,1f,fb,5f,3f,fc,7d,fb,1f,fe,7*7f,1f,fb
+,5f,3f,fc,7d,fb,7f,fe,7f,fb,1f,fe,67*7f,5f,3f,fd,fb,7e,7d,7d,fe
+,fb,7*7f,5f,3f,fd,fb,7e,7d,fe,fb,88*7f,7e,15*7f,7d,5f,3f,fb,28*7f
+,7d,15*7f,5f,3f,fd,77*7f,5f,3f,7f,fb,7e,7d,7d,fe,fb,7*7f,5f,3f
+,fd,fb,7e,7d,fe,fb,808*7f,7d,1f,fb,7d,7e,7e,fd,7c,7c,7*7f,5f,3f
+,fd,7c,7c,11*7f,7d,7c,7c,13*7f,5f,3f,fd,7e,fd,7c,10*7f,fd,7e,7d
+,7c,12*7f,fd,7e,7d,7d,44*7f,7c,15*7f,7d,7c,14*7f,7d,7c,14*7f,7d
+,7c,14*7f,5f,3f,f7,ef,12*7f,5f,3f,f7,ef,28*7f,1f,fb,7e,7f,fe,11*7f
+,1f,fb,7e,7f,fe,5f,3f,f7,ef,7*7f,5f,3f,fd,7c,12*7f,5f,3f,fd,7c
+,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fc,13*7f,5f,3f
+,fb,13*7f,3f,5f,dd,fb,7e,5d,fb,5f,fe,7*7f,3f,5d,fe,fe,fb,5f,fc
+,9*7f,7d,15*7f,fd,15*7f,5f,fc,14*7f,1f,fb,1d,de,fb,5e,fb,5f,fb
+,5f,3f,f7,ef,1f,fe,7f,1f,fb,1d,de,5e,ef,5e,f7,5f,fb,1f,fe,4*7f
+,7d,7c,14*7f,7d,7f,8*7c,22*7f,7d,7c,14*7f,7d,8*7c,7*7f,7d,5f,3f
+,fb,12*7f,7d,15*7f,7d,7f,5f,3f,f7,ef,10*7f,5f,3f,fd,7d,12*7f,7d,7d
+,14*7f,5f,3f,fd,bf,5f,fc,10*7f,5f,3f,fd,bf,5f,fb,10*7f,1d,de,fb
+,5e,fb,5f,fb,5f,3f,f7,ef,5*7f,1d,de,5e,ef,5e,f7,5f,fb,40*7f,7d
+,7e,7c,77*7f,5f,3f,fd,5f,3f,fb,42*7f,1f,fb,5f,3f,fc,7d,fb,7f,fe
+,7f,fb,1f,fe,7f,7f,7f,1f,fb,5f,3f,fc,7d,fb,1f,fe,71*7f,5f,3f,fd
+,fb,7e,7d,7d,fe,fb,7*7f,5f,3f,fd,fb,7e,7d,fe,fb,88*7f,7e,15*7f
+,7d,5f,3f,fb,28*7f,7d,15*7f,5f,3f,fd,77*7f,5f,3f,fd,fb,7e,7d,7d
+,fe,fb,7*7f,5f,3f,7f,fb,7e,7d,fe,fb,808*7f,7d,1f,fb,7d,7e,7e,fd
+,7c,7c,7*7f,5f,3f,fd,7c,7c,11*7f,7d,7c,7c,13*7f,5f,3f,fd,7e,fd
+,7c,10*7f,fd,7e,7d,7c,12*7f,fd,7e,7d,7d,37*7f,0,6*7f,7c,15*7f
+,7d,7c,14*7f,7d,7c,14*7f,7d,7c,15*7f,3f,f7,ef,28*7f,5f,3f,f7,ef
+,12*7f,1f,fb,7e,7f,fe,5f,3f,f7,ef,7*7f,1f,fb,7e,7f,fe,11*7f,5f
+,3f,fd,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fd,7c
+,12*7f,5f,3f,fc,13*7f,5f,3f,fb,13*7f,3f,5f,dd,fb,7e,5d,fb,5f,fe
+,7*7f,3f,5d,fe,fe,fb,5f,fc,9*7f,7d,15*7f,fd,15*7f,5f,fc,14*7f
+,1f,fb,1d,de,fb,5e,fb,5f,fb,5f,3f,f7,ef,1f,fe,7f,1f,fb,1d,de,5e
+,ef,5e,f7,5f,fb,1f,fe,4*7f,7d,7c,14*7f,7d,7f,8*7c,22*7f,7d,7c
+,14*7f,7d,8*7c,7*7f,7d,5f,3f,fb,12*7f,7d,7f,5f,3f,f7,ef,10*7f
+,7d,15*7f,5f,3f,fd,7d,12*7f,7d,7d,14*7f,5f,3f,fd,bf,5f,fc,10*7f
+,5f,3f,fd,bf,5f,fb,10*7f,1d,de,fb,5e,fb,5f,fb,5f,3f,f7,ef,5*7f
+,1d,de,5e,ef,5e,f7,5f,fb,40*7f,7d,7e,7c,77*7f,5f,3f,fd,5f,3f,fb
+,42*7f,1f,fb,5f,3f,fc,7d,fb,1f,fe,7*7f,1f,fb,5f,3f,fc,7d,fb,7f
+,fe,7f,fb,1f,fe,67*7f,5f,3f,fd,fb,7e,7d,7d,fe,fb,7*7f,5f,3f,fd
+,fb,7e,7d,fe,fb,88*7f,7e,15*7f,7d,5f,3f,fb,28*7f,7d,15*7f,5f,3f
+,fd,77*7f,5f,3f,7f,fb,7e,7d,7d,fe,fb,7*7f,5f,3f,fd,fb,7e,7d,fe
+,fb,808*7f,7d,1f,fb,7d,7e,7e,fd,7c,7c,7*7f,5f,3f,fd,7c,7c,11*7f
+,7d,7c,7c,13*7f,5f,3f,fd,7e,fd,7c,10*7f,fd,7e,7d,7c,12*7f,fd,7e
+,7d,7d,44*7f,7c,15*7f,7d,7c,14*7f,7d,7c,14*7f,7d,7c,14*7f,5f,3f
+,f7,ef,12*7f,5f,3f,f7,ef,28*7f,1f,fb,7e,7f,fe,11*7f,1f,fb,7e,7f
+,fe,5f,3f,f7,ef,7*7f,5f,3f,fd,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f
+,fd,7c,12*7f,5f,3f,fd,7c,12*7f,5f,3f,fc,13*7f,5f,3f,fb,13*7f,3f
+,5f,dd,fb,7e,5d,fb,5f,fe,7*7f,3f,5d,fe,fe,fb,5f,fc,9*7f,7d,15*7f
+,fd,15*7f,5f,fc,14*7f,1f,fb,1d,de,fb,5e,fb,5f,fb,5f,3f,f7,ef,1f
+,fe,7f,1f,fb,1d,de,5e,ef,5e,f7,5f,fb,1f,fe,4*7f,7d,7c,14*7f,7d
+,7f,8*7c,22*7f,7d,7c,14*7f,7d,8*7c,7*7f,7d,5f,3f,fb,12*7f,7d,15*7f
+,7d,7f,5f,3f,f7,ef,10*7f,5f,3f,fd,7d,12*7f,7d,7d,14*7f,5f,3f,fd
+,bf,5f,fc,10*7f,5f,3f,fd,bf,5f,fb,10*7f,1d,de,fb,5e,fb,5f,fb,5f
+,3f,f7,ef,5*7f,1d,de,5e,ef,5e,f7,5f,fb,40*7f,7d,7e,7c,77*7f,5f
+,3f,fd,5f,3f,fb,42*7f,1f,fb,5f,3f,fc,7d,fb,7f,fe,7f,fb,1f,fe,7f,7f,7f
+,1f,fb,5f,3f,fc,7d,fb,1f,fe,71*7f,5f,3f,fd,fb,7e,7d,7d,fe,fb,7*7f
+,5f,3f,fd,fb,7e,7d,fe,fb,88*7f,7e,15*7f,7d,5f,3f,fb,28*7f,7d,15*7f
+,5f,3f,fd,77*7f,5f,3f,fd,fb,7e,7d,7d,fe,fb,7*7f,5f,3f,7f,fb,7e
+,7d,fe,fb,808*7f,7d,1f,fb,7d,7e,7e,fd,7c,7c,7*7f,5f,3f,fd,7c,7c
+,11*7f,7d,7c,7c,13*7f,5f,3f,fd,7e,fd,7c,10*7f,fd,7e,7d,7c,12*7f
+,fd,7e,7d,7d,27*7f</data>
+        </entry>
+      </elementAttributes>
+      <pos x="1000" y="240"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Ground</elementName>
+      <elementAttributes/>
+      <pos x="980" y="480"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Ground</elementName>
+      <elementAttributes/>
+      <pos x="980" y="320"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="980" y="280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="980" y="440"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Clk</string>
+        </entry>
+      </elementAttributes>
+      <pos x="1000" y="300"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>Clk</string>
+        </entry>
+      </elementAttributes>
+      <pos x="1000" y="460"/>
+    </visualElement>
+    <visualElement>
+      <elementName>VDD</elementName>
+      <elementAttributes/>
+      <pos x="700" y="400"/>
+    </visualElement>
+    <visualElement>
+      <elementName>EEPROMDualPort</elementName>
+      <elementAttributes>
+        <entry>
+          <string>AddrBits</string>
+          <int>13</int>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>16</int>
+        </entry>
+        <entry>
+          <string>Data</string>
+          <data>727f,807f,8*7f,0,5*7f,727f,727c,807f,13*7f,727f,47d,3c7c,807f
+,12*7f,727f,47d,307c,807f,12*7f,727f,727d,307c,807f,12*7f,727f
+,405f,503f,71f7,70ef,807f,10*7f,727f,27f,27f,807f,12*7f,727f,405f
+,503f,71f7,70ef,807f,10*7f,727f,311f,10fb,47e,307f,70fe,405f,503f
+,71f7,70ef,807f,5*7f,727f,311f,10fb,47e,307f,70fe,27f,27f,807f
+,7*7f,727f,725f,723f,70fd,307c,807f,10*7f,727f,725f,723f,70fd
+,307c,807f,10*7f,727f,725f,723f,70fd,3c7c,807f,10*7f,727f,725f
+,723f,70fd,347c,807f,10*7f,727f,725f,723f,70fc,807f,11*7f,727f
+,725f,723f,10fb,807f,11*7f,727f,3f,45f,70dd,10fb,207e,45d,30fb
+,105f,70fe,807f,5*7f,727f,3f,45d,70fe,3cfe,10fb,105f,70fc,807f
+,7*7f,727f,47d,387f,807f,12*7f,727f,30fd,307f,807f,12*7f,727f
+,725f,60fc,807f,12*7f,727f,311f,10fb,41d,70de,40fb,305e,50fb,205f
+,30fb,405f,503f,71f7,70ef,311f,70fe,727f,311f,10fb,41d,70de,3c5e
+,70ef,3c5e,70f7,205f,10fb,331f,72fe,807f,7f,7f,727f,107d,307c
+,807f,12*7f,727f,107d,347f,8*307c,807f,4*7f,727f,807f,14*7f,727f
+,107d,307c,807f,12*7f,727f,107d,8*307c,807f,5*7f,727f,727d,725f
+,723f,20fb,807f,10*7f,727f,107d,307f,405f,503f,71f7,70ef,807f
+,8*7f,727f,107d,307f,27f,27f,807f,10*7f,727f,725f,723f,70fd,3c7d
+,807f,10*7f,727f,727d,3c7d,807f,12*7f,727f,725f,723f,71fd,70bf
+,205f,70fc,807f,8*7f,727f,725f,723f,71fd,70bf,205f,10fb,807f,8*7f
+,727f,41d,70de,40fb,305e,50fb,205f,30fb,405f,503f,71f7,70ef,807f
+,7f,7f,7f,727f,41d,70de,3c5e,70ef,3c5e,70f7,205f,10fb,807f,6*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,107d,317e,3c7c,807f,11*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,725f,723f,70fd,725f,723f,20fb,807f,8*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,311f,10fb,725f,723f,70fc,347d,3cfb,311f
+,70fe,807f,5*7f,727f,311f,10fb,725f,723f,70fc,347d,30fb,17f,70fe
+,7f,30fb,311f,70fe,807f,7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,725f,723f,70fd,10fb,207e,47d
+,3c7d,70fe,20fb,807f,5*7f,727f,725f,723f,70fd,10fb,47e,307d,70fe
+,20fb,807f,6*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,317e,807f,13*7f,727f,317d
+,725f,723f,20fb,807f,10*7f,727f,807f,14*7f,727f,107d,807f,13*7f
+,727f,725f,723f,70fd,807f,11*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,725f,723f,807f,10fb,207e
+,47d,3c7d,70fe,20fb,807f,5*7f,727f,725f,723f,70fd,10fb,47e,307d
+,70fe,20fb,807f,6*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,707d
+,311f,34fb,107d,727e,347e,70fd,307c,307c,807f,5*7f,727f,725f,723f
+,70fd,307c,307c,807f,9*7f,727f,727d,307c,307c,807f,11*7f,727f
+,725f,723f,10fd,307e,70fd,347c,807f,8*7f,727f,10fd,307e,727d,347c
+,807f,10*7f,727f,10fd,307e,727d,347d,807f,10*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,727c,807f,13*7f,727f,47d,3c7c,807f,12*7f
+,727f,47d,307c,807f,12*7f,727f,727d,307c,807f,12*7f,727f,405f
+,503f,71f7,70ef,807f,10*7f,727f,405f,503f,71f7,70ef,807f,10*7f
+,727f,27f,27f,807f,12*7f,727f,311f,10fb,47e,307f,70fe,27f,27f
+,807f,7*7f,727f,311f,10fb,47e,307f,70fe,405f,503f,71f7,70ef,807f
+,5*7f,727f,725f,723f,70fd,307c,807f,10*7f,727f,725f,723f,70fd
+,387c,807f,10*7f,727f,725f,723f,70fd,3c7c,807f,10*7f,727f,725f
+,723f,70fd,3c7c,807f,10*7f,727f,725f,723f,70fc,807f,11*7f,727f
+,725f,723f,10fb,807f,11*7f,727f,3f,45f,70dd,10fb,207e,45d,30fb
+,105f,70fe,807f,5*7f,727f,3f,45d,70fe,3cfe,10fb,105f,70fc,807f
+,7*7f,727f,47d,387f,807f,12*7f,727f,30fd,307f,807f,12*7f,727f
+,725f,60fc,807f,12*7f,727f,311f,10fb,41d,70de,40fb,305e,50fb,205f
+,30fb,405f,503f,71f7,70ef,311f,70fe,727f,311f,10fb,41d,70de,3c5e
+,70ef,3c5e,70f7,205f,10fb,331f,72fe,807f,7f,7f,727f,107d,307c
+,807f,12*7f,727f,107d,347f,8*387c,807f,4*7f,727f,807f,14*7f,727f
+,107d,387c,807f,12*7f,727f,107d,8*387c,807f,5*7f,727f,727d,725f
+,723f,20fb,807f,10*7f,727f,107d,307f,27f,27f,807f,10*7f,727f,107d
+,307f,405f,503f,71f7,70ef,807f,8*7f,727f,725f,723f,70fd,3c7d,807f
+,10*7f,727f,727d,3c7d,807f,12*7f,727f,725f,723f,71fd,70bf,205f
+,70fc,807f,8*7f,727f,725f,723f,71fd,70bf,205f,10fb,807f,8*7f,727f
+,41d,70de,40fb,305e,50fb,205f,30fb,405f,503f,71f7,70ef,807f,7f,7f,7f
+,727f,41d,70de,3c5e,70ef,3c5e,70f7,205f,10fb,807f,6*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,107d,317e,3c7c,807f,11*7f,727f,807f
+,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,725f
+,723f,70fd,725f,723f,20fb,807f,8*7f,727f,807f,14*7f,727f,807f
+,14*7f,727f,311f,10fb,725f,723f,70fc,347d,3cfb,17f,70fe,7f,3cfb
+,311f,70fe,807f,7f,727f,311f,10fb,725f,723f,70fc,347d,30fb,311f
+,70fe,807f,5*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,725f,723f,70fd,10fb,207e,47d,3c7d,70fe,20fb
+,807f,5*7f,727f,725f,723f,70fd,10fb,47e,307d,70fe,20fb,807f,6*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,317e,807f,13*7f,727f,317d,725f,723f,20fb
+,807f,10*7f,727f,807f,14*7f,727f,107d,807f,13*7f,727f,725f,723f
+,70fd,807f,11*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,725f,723f,70fd,10fb,207e,47d,3c7d,70fe,20fb
+,807f,5*7f,727f,725f,723f,807f,10fb,47e,307d,70fe,20fb,807f,6*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,707d,311f,34fb,107d,727e
+,347e,70fd,307c,307c,807f,5*7f,727f,725f,723f,70fd,307c,307c,807f
+,9*7f,727f,727d,307c,307c,807f,11*7f,727f,725f,723f,10fd,307e
+,70fd,347c,807f,8*7f,727f,10fd,307e,727d,347c,807f,10*7f,727f
+,10fd,307e,727d,347d,807f,10*7f,727f,807f,14*7f,727f,807f,8*7f
+,0,5*7f,727f,727c,807f,13*7f,727f,47d,3c7c,807f,12*7f,727f,47d
+,307c,807f,12*7f,727f,727d,307c,807f,12*7f,727f,405f,503f,71f7
+,70ef,807f,10*7f,727f,27f,27f,807f,12*7f,727f,405f,503f,71f7,70ef
+,807f,10*7f,727f,311f,10fb,47e,307f,70fe,405f,503f,71f7,70ef,807f
+,5*7f,727f,311f,10fb,47e,307f,70fe,27f,27f,807f,7*7f,727f,725f
+,723f,70fd,307c,807f,10*7f,727f,725f,723f,70fd,307c,807f,10*7f
+,727f,725f,723f,70fd,3c7c,807f,10*7f,727f,725f,723f,70fd,347c
+,807f,10*7f,727f,725f,723f,70fc,807f,11*7f,727f,725f,723f,10fb
+,807f,11*7f,727f,3f,45f,70dd,10fb,207e,45d,30fb,105f,70fe,807f
+,5*7f,727f,3f,45d,70fe,3cfe,10fb,105f,70fc,807f,7*7f,727f,47d
+,387f,807f,12*7f,727f,30fd,307f,807f,12*7f,727f,725f,60fc,807f
+,12*7f,727f,311f,10fb,41d,70de,40fb,305e,50fb,205f,30fb,405f,503f
+,71f7,70ef,311f,70fe,727f,311f,10fb,41d,70de,3c5e,70ef,3c5e,70f7
+,205f,10fb,331f,72fe,807f,7f,7f,727f,107d,307c,807f,12*7f,727f
+,107d,347f,8*307c,807f,4*7f,727f,807f,14*7f,727f,107d,307c,807f
+,12*7f,727f,107d,8*307c,807f,5*7f,727f,727d,725f,723f,20fb,807f
+,10*7f,727f,107d,307f,405f,503f,71f7,70ef,807f,8*7f,727f,107d
+,307f,27f,27f,807f,10*7f,727f,725f,723f,70fd,3c7d,807f,10*7f,727f
+,727d,3c7d,807f,12*7f,727f,725f,723f,71fd,70bf,205f,70fc,807f
+,8*7f,727f,725f,723f,71fd,70bf,205f,10fb,807f,8*7f,727f,41d,70de
+,40fb,305e,50fb,205f,30fb,405f,503f,71f7,70ef,807f,7f,7f,7f,727f
+,41d,70de,3c5e,70ef,3c5e,70f7,205f,10fb,807f,6*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,107d,317e,3c7c,807f,11*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,725f,723f
+,70fd,725f,723f,20fb,807f,8*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,311f,10fb,725f,723f,70fc,347d,3cfb,311f,70fe,807f,5*7f,727f
+,311f,10fb,725f,723f,70fc,347d,30fb,17f,70fe,7f,30fb,311f,70fe
+,807f,7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,725f,723f,70fd,10fb,207e,47d,3c7d,70fe,20fb,807f
+,5*7f,727f,725f,723f,70fd,10fb,47e,307d,70fe,20fb,807f,6*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,317e,807f,13*7f,727f,317d,725f,723f,20fb,807f
+,10*7f,727f,807f,14*7f,727f,107d,807f,13*7f,727f,725f,723f,70fd
+,807f,11*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,725f,723f,807f,10fb,207e,47d,3c7d,70fe,20fb,807f
+,5*7f,727f,725f,723f,70fd,10fb,47e,307d,70fe,20fb,807f,6*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,707d,311f,34fb,107d,727e,347e
+,70fd,307c,307c,807f,5*7f,727f,725f,723f,70fd,307c,307c,807f,9*7f
+,727f,727d,307c,307c,807f,11*7f,727f,725f,723f,10fd,307e,70fd
+,347c,807f,8*7f,727f,10fd,307e,727d,347c,807f,10*7f,727f,10fd
+,307e,727d,347d,807f,10*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,727c,807f,13*7f,727f,47d,3c7c,807f,12*7f,727f,47d,307c,807f,12*7f
+,727f,727d,307c,807f,12*7f,727f,405f,503f,71f7,70ef,807f,10*7f
+,727f,405f,503f,71f7,70ef,807f,10*7f,727f,27f,27f,807f,12*7f,727f
+,311f,10fb,47e,307f,70fe,27f,27f,807f,7*7f,727f,311f,10fb,47e
+,307f,70fe,405f,503f,71f7,70ef,807f,5*7f,727f,725f,723f,70fd,307c
+,807f,10*7f,727f,725f,723f,70fd,387c,807f,10*7f,727f,725f,723f
+,70fd,3c7c,807f,10*7f,727f,725f,723f,70fd,3c7c,807f,10*7f,727f
+,725f,723f,70fc,807f,11*7f,727f,725f,723f,10fb,807f,11*7f,727f
+,3f,45f,70dd,10fb,207e,45d,30fb,105f,70fe,807f,5*7f,727f,3f,45d
+,70fe,3cfe,10fb,105f,70fc,807f,7*7f,727f,47d,387f,807f,12*7f,727f
+,30fd,307f,807f,12*7f,727f,725f,60fc,807f,12*7f,727f,311f,10fb
+,41d,70de,40fb,305e,50fb,205f,30fb,405f,503f,71f7,70ef,311f,70fe
+,727f,311f,10fb,41d,70de,3c5e,70ef,3c5e,70f7,205f,10fb,331f,72fe
+,807f,7f,7f,727f,107d,307c,807f,12*7f,727f,107d,347f,8*387c,807f
+,4*7f,727f,807f,14*7f,727f,107d,387c,807f,12*7f,727f,107d,8*387c
+,807f,5*7f,727f,727d,725f,723f,20fb,807f,10*7f,727f,107d,307f
+,27f,27f,807f,10*7f,727f,107d,307f,405f,503f,71f7,70ef,807f,8*7f
+,727f,725f,723f,70fd,3c7d,807f,10*7f,727f,727d,3c7d,807f,12*7f
+,727f,725f,723f,71fd,70bf,205f,70fc,807f,8*7f,727f,725f,723f,71fd
+,70bf,205f,10fb,807f,8*7f,727f,41d,70de,40fb,305e,50fb,205f,30fb
+,405f,503f,71f7,70ef,807f,7f,7f,7f,727f,41d,70de,3c5e,70ef,3c5e
+,70f7,205f,10fb,807f,6*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,107d,317e,3c7c,807f,11*7f,727f,807f,14*7f,727f,807f,14*7f,727f
+,807f,14*7f,727f,807f,14*7f,727f,725f,723f,70fd,725f,723f,20fb
+,807f,8*7f,727f,807f,14*7f,727f,807f,14*7f,727f,311f,10fb,725f
+,723f,70fc,347d,3cfb,17f,70fe,7f,3cfb,311f,70fe,807f,7f,727f,311f
+,10fb,725f,723f,70fc,347d,30fb,311f,70fe,807f,5*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,725f,723f
+,70fd,10fb,207e,47d,3c7d,70fe,20fb,807f,5*7f,727f,725f,723f,70fd
+,10fb,47e,307d,70fe,20fb,807f,6*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,317e,807f
+,13*7f,727f,317d,725f,723f,20fb,807f,10*7f,727f,807f,14*7f,727f
+,107d,807f,13*7f,727f,725f,723f,70fd,807f,11*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,725f,723f
+,70fd,10fb,207e,47d,3c7d,70fe,20fb,807f,5*7f,727f,725f,723f,807f
+,10fb,47e,307d,70fe,20fb,807f,6*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f,727f,807f,14*7f
+,727f,707d,311f,34fb,107d,727e,347e,70fd,307c,307c,807f,5*7f,727f
+,725f,723f,70fd,307c,307c,807f,9*7f,727f,727d,307c,307c,807f,11*7f
+,727f,725f,723f,10fd,307e,70fd,347c,807f,8*7f,727f,10fd,307e,727d
+,347c,807f,10*7f,727f,10fd,307e,727d,347d,807f,10*7f,727f,807f
+,13*7f,807f</data>
+        </entry>
+      </elementAttributes>
+      <pos x="720" y="320"/>
+    </visualElement>
+  </visualElements>
+  <wires>
+    <wire>
+      <p1 x="680" y="320"/>
+      <p2 x="720" y="320"/>
+    </wire>
+    <wire>
+      <p1 x="980" y="320"/>
+      <p2 x="1000" y="320"/>
+    </wire>
+    <wire>
+      <p1 x="980" y="480"/>
+      <p2 x="1000" y="480"/>
+    </wire>
+    <wire>
+      <p1 x="620" y="160"/>
+      <p2 x="640" y="160"/>
+    </wire>
+    <wire>
+      <p1 x="920" y="260"/>
+      <p2 x="1000" y="260"/>
+    </wire>
+    <wire>
+      <p1 x="920" y="420"/>
+      <p2 x="1000" y="420"/>
+    </wire>
+    <wire>
+      <p1 x="440" y="360"/>
+      <p2 x="460" y="360"/>
+    </wire>
+    <wire>
+      <p1 x="780" y="360"/>
+      <p2 x="860" y="360"/>
+    </wire>
+    <wire>
+      <p1 x="880" y="360"/>
+      <p2 x="920" y="360"/>
+    </wire>
+    <wire>
+      <p1 x="700" y="360"/>
+      <p2 x="720" y="360"/>
+    </wire>
+    <wire>
+      <p1 x="340" y="200"/>
+      <p2 x="360" y="200"/>
+    </wire>
+    <wire>
+      <p1 x="420" y="200"/>
+      <p2 x="440" y="200"/>
+    </wire>
+    <wire>
+      <p1 x="660" y="200"/>
+      <p2 x="680" y="200"/>
+    </wire>
+    <wire>
+      <p1 x="620" y="200"/>
+      <p2 x="640" y="200"/>
+    </wire>
+    <wire>
+      <p1 x="940" y="400"/>
+      <p2 x="1000" y="400"/>
+    </wire>
+    <wire>
+      <p1 x="700" y="400"/>
+      <p2 x="720" y="400"/>
+    </wire>
+    <wire>
+      <p1 x="360" y="240"/>
+      <p2 x="420" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="680" y="240"/>
+      <p2 x="940" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="940" y="240"/>
+      <p2 x="1000" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="460" y="80"/>
+      <p2 x="640" y="80"/>
+    </wire>
+    <wire>
+      <p1 x="600" y="340"/>
+      <p2 x="720" y="340"/>
+    </wire>
+    <wire>
+      <p1 x="340" y="340"/>
+      <p2 x="360" y="340"/>
+    </wire>
+    <wire>
+      <p1 x="620" y="120"/>
+      <p2 x="640" y="120"/>
+    </wire>
+    <wire>
+      <p1 x="980" y="440"/>
+      <p2 x="1000" y="440"/>
+    </wire>
+    <wire>
+      <p1 x="980" y="280"/>
+      <p2 x="1000" y="280"/>
+    </wire>
+    <wire>
+      <p1 x="340" y="380"/>
+      <p2 x="360" y="380"/>
+    </wire>
+    <wire>
+      <p1 x="880" y="380"/>
+      <p2 x="920" y="380"/>
+    </wire>
+    <wire>
+      <p1 x="420" y="220"/>
+      <p2 x="420" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="680" y="200"/>
+      <p2 x="680" y="240"/>
+    </wire>
+    <wire>
+      <p1 x="680" y="240"/>
+      <p2 x="680" y="320"/>
+    </wire>
+    <wire>
+      <p1 x="920" y="260"/>
+      <p2 x="920" y="360"/>
+    </wire>
+    <wire>
+      <p1 x="920" y="380"/>
+      <p2 x="920" y="420"/>
+    </wire>
+    <wire>
+      <p1 x="860" y="560"/>
+      <p2 x="860" y="580"/>
+    </wire>
+    <wire>
+      <p1 x="940" y="240"/>
+      <p2 x="940" y="400"/>
+    </wire>
+  </wires>
+  <measurementOrdering/>
+</circuit>
