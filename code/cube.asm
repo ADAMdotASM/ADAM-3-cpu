@@ -430,11 +430,11 @@ draw_screen:
     .loop:
     ldr .pointer
     bnz .pixelon
-    sti "." terminal
+    ;sti "." terminal
     sti " " terminal
     jmp .loopdone
     .pixelon:
-    sti "#" terminal
+    ;sti "#" terminal
     sti "#" terminal
     .loopdone:
     inw .pointer
