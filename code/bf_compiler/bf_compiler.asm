@@ -1,10 +1,16 @@
-; takes a brainfuck program from the user and compiles it into native code
+; Takes a brainfuck program from the user and compiles it into native code
 ; limitations:
 ;    - no backspace support, since the program is directly compiled into memory
+;    - the space for the compiled program can be changed below
 ;    - loops can only be nested 128 times, since the loop stack is only 256 bytes
-;    - there are 256 cells that are 8 bit, so 256 values per cell 
+;    - the cells are 8 bit, so 256 values per cell 
+;    - the amount of cells can be changed below
+;    - the data pointer does not wrap around, so dont move it outside of the data buffer
 ;
 ; Written by Oliver S. 2026
+
+available_code_space = 4096        ; change this to change the space available for the compiled program
+available_program_data_space = 256 ; change this to change the amount of cells the program can use
 
 #include "../ruledef.asm"
 #include "pseudo_instructions.asm"
@@ -27,12 +33,12 @@ prog_loop_stack: #res 256
 
 ; where the compiled code of the program resides
 prog_code_buf_ptr: #res 2
-prog_code_buf: #res 4096
+prog_code_buf: #res available_code_space
 .size = $ - prog_code_buf    ; size of the buffer
 
 ; stuff the programm will use at runtime
 prog_data_ptr: #res 2
-prog_data_buf: #res 256
+prog_data_buf: #res available_program_data_space
     .size = $ - prog_data_buf
 
 
