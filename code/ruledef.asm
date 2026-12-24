@@ -60,6 +60,10 @@
 
     ixc {value: u16} => 0x45 @ $le(value)
     dxc {value: u16} => 0x46 @ $le(value)
+    slx {value: u16} => 0x47 @ $le(value)
+    rlx {value: u16} => 0x48 @ $le(value)
+
+    adx {value: u16} => 0x4b @ $le(value)
 
 
 
@@ -98,3 +102,12 @@ initialiseCPU:
 controller = 0x00
 keyboard = 0x01
 terminal = 0xfd00
+
+
+;COMMON MACROS 
+#ruledef{
+    halt => asm{
+        halt:
+            jmp halt
+    }
+}

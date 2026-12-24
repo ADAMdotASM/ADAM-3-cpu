@@ -1,11 +1,14 @@
 #include "ruledef.asm"
 
 start:
-    ldi 0
+    ldi 3
+    sta var
+
     loop:
-    sta terminal
-    inc
-    bnc loop
+    adx var
+    jmp loop
 
 halt:
     jmp halt
+
+var: #res 2

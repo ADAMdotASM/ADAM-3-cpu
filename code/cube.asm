@@ -1,77 +1,223 @@
 #include "ruledef.asm"
+#include "fplib.asm"
+#include "trig_LUT.asm"
 
 screen_buffer = 0x1000
 screen_width = 38
 screen_height = 22
+angle_change = 5
 
 start:
-    
+    initialise_points:
+        sti -2 point1 + 1
+        sti -2 point1 + 3
+
+        sti 2 point2 + 1
+        sti -1 point2 + 3
+        ;sti 0x80 point2 + 2
+
+        sti 1 point3 + 1
+        sti 1 point3 + 3
+
+        sti -1 point4 + 1
+        sti 1 point4 + 3
+        
     mainloop:
+        cal apply_rotation
+        cal apply_scale
+        cal apply_translation
+        
+
         cal clear_screen
         cal drawing_routine
         cal display
 
         inx frame
-        cal wait_for_input
+        ldi angle_change
+        adx theta
         jmp mainloop
 
-halt:
-    jmp halt
+halt
 
 
+theta: #res 1
 frame: #res 1
+point1: #res 4
+point2: #res 4
+point3: #res 4
+point4: #res 4
 
+point_corrected1: #res 4
+point_corrected2: #res 4
+point_corrected3: #res 4
+point_corrected4: #res 4
 
-;store seed into prng_seed, invoke for a random 8bit number
-prng:
-    sti 8 prng_count
-    lda prng_seed
-    .loop:
-        rol
-        sta prng_seed
-        lda prng_seed + 1
-        rol
-        sta prng_seed + 1
-        lda prng_seed
-        bnc .skip
-        ;0x39 is the spigot tap spots
-        xri 0x39
-        .skip:
-        dex prng_count
-        bnz .loop
-        sta prng_seed
+;prints Acc to terminal as hex
+printByte:
+    psh
+    psh
+    rsh
+    rsh
+    rsh
+    rsh
+    cal printHex
+    printHex:
+        ani 0x0f
+        cmi 0x0a
+        blt .number
+        adi 0x07
+    .number:
+        adi 0x30
+        sta terminal
+        pop
         ret
-    prng_seed: #d8 0x02, 0x05
-    prng_count: #res 1
+;translates each point so 0,0 is at the centre of the screen
+apply_translation:
+    ;add x offset into each point
+    ldi screen_width / 2
+    adx point_corrected1 + 1
+    adx point_corrected2 + 1
+    adx point_corrected3 + 1
+    adx point_corrected4 + 1
+
+    ;add y offset into each point
+    ldi screen_height / 2
+    adx point_corrected1 + 3
+    adx point_corrected2 + 3
+    adx point_corrected3 + 3
+    adx point_corrected4 + 3
+
+    ret
+;scales each point by 4
+apply_scale:
+    ;x points
+    slx point_corrected1 
+    rlx point_corrected1 + 1
+    slx point_corrected1
+    rlx point_corrected1 + 1
+
+    slx point_corrected2
+    rlx point_corrected2 + 1
+    slx point_corrected2
+    rlx point_corrected2 + 1
+
+    slx point_corrected3
+    rlx point_corrected3 + 1
+    slx point_corrected3
+    rlx point_corrected3 + 1
+
+    slx point_corrected4
+    rlx point_corrected4 + 1
+    slx point_corrected4
+    rlx point_corrected4 + 1
+
+    ;y points
+    slx point_corrected1 + 2
+    rlx point_corrected1 + 3
+    slx point_corrected1 + 2
+    rlx point_corrected1 + 3
+
+    slx point_corrected2 + 2
+    rlx point_corrected2 + 3
+    slx point_corrected2 + 2
+    rlx point_corrected2 + 3
+
+    slx point_corrected3 + 2
+    rlx point_corrected3 + 3
+    slx point_corrected3 + 2
+    rlx point_corrected3 + 3
+
+    slx point_corrected4 + 2
+    rlx point_corrected4 + 3
+    slx point_corrected4 + 2
+    rlx point_corrected4 + 3
+
+    ret
+
+    
+;takes each point and rotates them around the origin by theta
+apply_rotation:
+    ;gets sin of current angle
+    ldi lo(sin)
+    sta .sin_pointer
+    ldi hi(sin)
+    sta .sin_pointer + 1
+    lda theta
+    rsh
+    rsh
+    rsh
+    adx .sin_pointer
+    ixc .sin_pointer + 1
+    ldr .sin_pointer
+
+    
+    
+    mov point1 point_corrected1
+    mov point2 point_corrected2
+    mov point3 point_corrected3
+    mov point4 point_corrected4
+
+    mov point1 + 1 point_corrected1 + 1
+    mov point2 + 1 point_corrected2 + 1
+    mov point3 + 1 point_corrected3 + 1
+    mov point4 + 1 point_corrected4 + 1
+
+    mov point1 + 2 point_corrected1 + 2
+    mov point2 + 2 point_corrected2 + 2
+    mov point3 + 2 point_corrected3 + 2
+    mov point4 + 2 point_corrected4 + 2
+
+    mov point1 + 3 point_corrected1 + 3
+    mov point2 + 3 point_corrected2 + 3
+    mov point3 + 3 point_corrected3 + 3
+    mov point4 + 3 point_corrected4 + 3
+
+    ret
+    .sin_pointer: #res 2
+    .cos_pointer: #res 2
+
 ;handles all screen drawing
 drawing_routine:
-    ldi 5
+    lda point_corrected1 + 1
     psh
-    ldi 3
+    lda point_corrected1 + 3
     psh
-    ldi 14
+    lda point_corrected2 + 1
     psh
-    ldi 20
-    psh
-    cal draw_line
-    ldi 14
-    psh
-    ldi 20
-    psh
-    ldi 24
-    psh
-    ldi 8
+    lda point_corrected2 + 3
     psh
     cal draw_line
-    ldi 24
+
+    lda point_corrected2 + 1
     psh
-    ldi 8
+    lda point_corrected2 + 3
     psh
-    ldi 5
+    lda point_corrected3 + 1
     psh
-    ldi 3
+    lda point_corrected3 + 3
     psh
     cal draw_line
+
+    lda point_corrected3 + 1
+    psh
+    lda point_corrected3 + 3
+    psh
+    lda point_corrected4 + 1
+    psh
+    lda point_corrected4 + 3
+    psh
+    cal draw_line
+
+    lda point_corrected4 + 1
+    psh
+    lda point_corrected4 + 3
+    psh
+    lda point_corrected1 + 1
+    psh
+    lda point_corrected1 + 3
+    psh
+    cal draw_line
+
     ret
 
 ;cal to return the abs value of A
@@ -356,6 +502,7 @@ plot_pixel:
 
     ldi 1
     str .pointer
+    .end:
     ret
     .pointer: #res 2
     .x: #res 1
@@ -363,7 +510,6 @@ plot_pixel:
 
 ;halts program until any input is given
 wait_for_input:
-    inw prng_seed
     din keyboard
     biz wait_for_input
     ret
@@ -430,11 +576,11 @@ draw_screen:
     .loop:
     ldr .pointer
     bnz .pixelon
-    ;sti "." terminal
+    sti "." terminal
     sti " " terminal
     jmp .loopdone
     .pixelon:
-    ;sti "#" terminal
+    sti "#" terminal
     sti "#" terminal
     .loopdone:
     inw .pointer

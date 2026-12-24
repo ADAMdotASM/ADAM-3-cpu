@@ -1,0 +1,4 @@
+#include "ruledef.asm"
+
+start:
+    
