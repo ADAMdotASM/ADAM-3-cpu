@@ -3,7 +3,6 @@
 ; helper functions
 
 ; copy - copys n bytes from a to b. push in following order: a msb, a lsb, b msb, b lsb, n 
-;#bank code
 copy:
     pox .length
     pow .target
@@ -25,13 +24,11 @@ copy:
     
     .end:
     ret
-    
-;#bank bss
+
     .length: #res 1
     .source: #res 2
     .target: #res 2
 
-;#bank code
 ; print string alternative with the push order switched (MSB first)
 printstring_alt:
     pop

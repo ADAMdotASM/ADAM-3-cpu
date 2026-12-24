@@ -1,18 +1,17 @@
-#include "../ruledef.asm"
-#include "pseudo_instructions.asm"
-;#include "memdef.asm"
-;#include "../stdlib.asm"
-#include "helperfunctions.asm"
-
 ; takes a brainfuck program from the user and compiles it into native code
 ; limitations:
 ;    - no backspace support, since the program is directly compiled into memory
 ;    - loops can only be nested 128 times, since the loop stack is only 256 bytes
 ;    - there are 256 cells that are 8 bit, so 256 values per cell 
+;
+; Written by Oliver S. 2026
+
+#include "../ruledef.asm"
+#include "pseudo_instructions.asm"
+#include "helperfunctions.asm"
 
 
 ; --- global initzialized variables ----
-;#bank data
 start_msg:
 #d "\ntype in bf program and press enter to run, no backspace support (u have to restart if u make a mistake)\n", 0`8
 prog_run_msg:
@@ -21,8 +20,6 @@ prog_return_msg:
 #d "\nprogram returned\n", 0`8
 
 ; --- global uninitzialized variables ---
-;#bank bss
-
 ; used for compiling
 loop_stack_ptr: #res 2
 #align 8 * 256
@@ -40,7 +37,6 @@ prog_data_buf: #res 256
 
 
 ; --- program entry point ---
-;#bank code
 start:
     ; print start message
     pwi start_msg
@@ -65,7 +61,6 @@ start:
     jmp start
 
 
-;#bank code
 get_code:
     ; initzialize code and loop stack pointer
     sti lo(prog_code_buf), prog_code_buf_ptr
@@ -220,10 +215,8 @@ get_code:
         str prog_code_buf_ptr
         ret
 
-    ;#bank bss
     .opening_adr: #res 2
     .closing_adr: #res 2
-    ;#bank code
 
 ; copies a code block to the program code buffer. push in the following order: code block msb, code block lsb, size of the code block
 copy_code_block:
@@ -241,13 +234,11 @@ copy_code_block:
     .end:
     ret
 
-    ;#bank bss
     .length: #res 1
 
 
 ; here are the code blocks the compiled program will be made of 
 ; each character will be translated into one of these blocks
-;#bank code
 plus_code:
     ldr prog_data_ptr
     inc
@@ -292,7 +283,6 @@ loop_end_code:
     .size = $ - loop_end_code
 
 ; zeros the data field and sets data pointer to 0
-;#bank code
 prepare_for_run:
     ; zero out the data buffer
     sti lo(prog_data_buf), prog_data_ptr
@@ -318,7 +308,6 @@ prepare_for_run:
     ret
 
 ; waits for byte from input, returns on stack
-;#bank code
 wait_in:
     din keyboard
     cmi 0
